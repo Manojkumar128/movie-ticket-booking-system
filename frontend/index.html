@@ -1,0 +1,87 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Movie Ticket Booking</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>🎬 Movie Ticket Booking  🎟️</h1>
+
+  <!-- Movie Cards Section 
+  <div class="container" id="movieList"></div>
+  <!-- Add this after <div class="container" id="movieList"></div> 
+
+<div id="seatBookingSection" style="margin: 30px auto; max-width: 500px; background: #232323; border-radius: 10px; padding: 20px;">
+  <h2>Select Movie & Seats</h2>
+  <select id="movieSelect"></select>
+  <div id="seatLayout" style="display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0;"></div>
+  <div>
+    <span>Selected Seats: <span id="count">0</span></span> |
+    <span>Total: ₹<span id="total">0</span></span>
+  </div>
+  <button id="confirmBtn" style="margin-top: 15px;">Confirm Booking</button>
+</div>
+
+   Ticket Confirmation Section 
+  <div id="ticket" style="display:none;">
+    <h2>✅ Booking Confirmed!</h2>
+    <p>Movie: <span id="tName"></span></p>
+    <p>Time: <span id="tTime"></span></p>
+    <p>Seats: <span id="tSeats"></span></p>
+    <p>Total: ₹<span id="tTotal"></span></p>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html> -->
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Movie Ticket Booking</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>🎬 Movie Ticket Booking 🎟️</h1>
+
+  <!-- Movie Cards Section -->
+  <div class="container" id="movieList"></div>
+
+  <!-- Show Timings Section (hidden by default) -->
+  <div id="showTimingsSection" style="display:none; margin: 30px auto; max-width: 500px; background: #232323; border-radius: 10px; padding: 20px;">
+    <h2 id="showMovieTitle"></h2>
+    <div id="showTimings"></div>
+    <button id="backToMoviesBtn" style="margin-top:15px;">Back to Movies</button>
+  </div>
+
+  <!-- Seat Selection Section (hidden by default) -->
+  <div id="seatBookingSection" style="display:none; margin: 30px auto; max-width: 500px; background: #232323; border-radius: 10px; padding: 20px;">
+    <h2 id="seatMovieTitle"></h2>
+    <div id="seatShowTime"></div>
+    <div id="seatLayout" style="display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0;"></div>
+    <div>
+      <span>No. of Tickets: <span id="count">0</span></span> |
+      <span>Total: ₹<span id="total">0</span></span>
+    </div>
+    <button id="confirmBtn" style="margin-top: 15px;">Proceed to Pay</button>
+    <button id="backToShowsBtn" style="margin-top: 15px; margin-left: 10px;">Back to Shows</button>
+  </div>
+
+  <!-- Ticket Confirmation Section -->
+  <div id="ticket" style="display:none;">
+    <h2>✅ Booking Confirmed!</h2>
+    <p>Movie: <span id="tName"></span></p>
+    <p>Time: <span id="tTime"></span></p>
+    <p>Seats: <span id="tSeats"></span></p>
+    <p>Total: ₹<span id="tTotal"></span></p>
+    <button id="bookAnotherBtn" style="margin-top:15px;">Book Another Ticket</button>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
